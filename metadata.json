@@ -1,0 +1,8 @@
+{
+  "name": "AI Guard: Website Blocker",
+  "description": "Hệ thống quản lý chặn trang web thông minh tích hợp AI Gemini để tự động nhận diện và ngăn chặn các nội dung chơi game.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
